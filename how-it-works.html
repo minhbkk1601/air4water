@@ -16,7 +16,7 @@
 body{margin:0;background:#0A2540}
 a{color:#7FD3E0}a:hover{color:#FFFFFF}
 input,textarea,button{font:inherit}
-@media (max-width:760px){nav[aria-label=Main]{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:flex-start;flex-wrap:wrap;gap:8px 20px !important;font-size:14px !important;white-space:nowrap}.h1{font-size:40px !important}.sec{padding-top:64px !important;padding-bottom:64px !important}}
+@media (max-width:760px){.loop{grid-template-columns:1fr !important}.loop>[aria-hidden]{transform:rotate(90deg);height:24px}.invert{grid-template-columns:1fr !important}.invert>[aria-hidden]{transform:rotate(90deg);height:32px}nav[aria-label=Main]{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:flex-start;flex-wrap:wrap;gap:8px 20px !important;font-size:14px !important;white-space:nowrap}.h1{font-size:40px !important}.sec{padding-top:64px !important;padding-bottom:64px !important}}
 </style>
 </head>
 <body>
@@ -36,6 +36,41 @@ input,textarea,button{font:inherit}
 </nav>
 </header>
 <main style="flex: 1 0 auto">
+<section style="background: #0F2E4E; border-top: 1px solid #1F4A73; border-bottom: 1px solid #1F4A73">
+<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 80px 24px">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #13A8BE">From waste to value</p>
+<h1 class="h1" style="margin: 0 0 12px; font-size: 40px; line-height: 1.12; color: #FFFFFF; font-weight: 800; max-width: 800px">Your AC already pulls water out of the air. We stop it going down the drain.</h1>
+<p style="margin: 0 0 36px; font-size: 17px; max-width: 700px">Almost all the water an air conditioner removes is treated as waste. AIR4WATER captures it and turns it into value.</p>
+<div class="loop" style="display: grid; grid-template-columns: minmax(0,1fr) 32px minmax(0,1fr) 32px minmax(0,1fr); gap: 12px; align-items: stretch">
+<div style="background: #12355A; border: 1px solid #1F4A73; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #13A8BE">01</span><div style="font-size: 24px; font-weight: 800; line-height: 1.15; color: #FFFFFF">Fresh air in</div><p style="margin: 0; font-size: 15px">Filtered outdoor air is brought into the home, renewing indoor air all day.</p></div>
+<div aria-hidden="true" style="display: flex; align-items: center; justify-content: center; color: #13A8BE; font-size: 28px; font-weight: 700">→</div>
+<div style="background: #12355A; border: 1px solid #1F4A73; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #13A8BE">02</span><div style="font-size: 24px; font-weight: 800; line-height: 1.15; color: #FFFFFF">Humidity captured</div><p style="margin: 0; font-size: 15px">Excess humidity is removed, producing far more water than a conventional AC.</p></div>
+<div aria-hidden="true" style="display: flex; align-items: center; justify-content: center; color: #13A8BE; font-size: 28px; font-weight: 700">→</div>
+<div style="background: #12355A; border: 1px solid #13A8BE; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #13A8BE">03</span><div style="font-size: 24px; font-weight: 800; line-height: 1.15; color: #7FD3E0">Drinking water</div><p style="margin: 0; font-size: 15px">The condensate becomes safe, reliable drinking water instead of waste.</p></div>
+</div>
+<div style="margin-top: 24px; display: flex; gap: 16px; align-items: flex-start; padding: 20px 24px; border-radius: 14px; border-left: 4px solid #13A8BE; background: rgba(19,168,190,0.08)">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7FD3E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: 0 0 auto; margin-top: 2px"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+<p style="margin: 0; font-size: 16px"><strong style="color: #FFFFFF">No extra energy-hungry process.</strong> AIR4WATER uses the cooling energy your AC already produces, so it avoids the energy-intensive methods of conventional atmospheric water generators.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 80px 24px">
+<p style="margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #13A8BE">Health that pays back</p>
+<h2 style="margin: 0 0 36px; font-size: 34px; line-height: 1.15; color: #FFFFFF; font-weight: 800; max-width: 760px">More fresh air means more water.</h2>
+<div class="invert" style="display: grid; grid-template-columns: minmax(0,1fr) 48px minmax(0,1fr); gap: 12px; align-items: stretch">
+<div style="border: 1px solid #1F4A73; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #8FA3B8">TRADITIONAL VENTILATION</span><div style="font-size: 26px; font-weight: 800; line-height: 1.15; color: #FFFFFF">Fresh air is a cost</div><p style="margin: 0; font-size: 15px">Better air for your health, paid for in energy, with nothing in return.</p></div>
+<div aria-hidden="true" style="display: flex; align-items: center; justify-content: center; color: #13A8BE; font-size: 32px; font-weight: 700">→</div>
+<div style="background: #12355A; border: 1px solid #13A8BE; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; color: #13A8BE">AIR4WATER</span><div style="font-size: 26px; font-weight: 800; line-height: 1.15; color: #7FD3E0">Fresh air creates value</div><p style="margin: 0; font-size: 15px">The more you ventilate, the more condensate you collect, and the more drinking water you get.</p></div>
+</div>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 20px; font-size: 20px; font-weight: 700; color: #FFFFFF; text-align: center">
+<span>Ventilation <span style="color: #13A8BE">↑</span></span><span aria-hidden="true" style="color: #3A6B8F">→</span><span>Condensate <span style="color: #13A8BE">↑</span></span><span aria-hidden="true" style="color: #3A6B8F">→</span><span style="color: #7FD3E0">Drinking water ↑</span>
+</div>
+<p style="margin: 12px auto 0; font-size: 16px; text-align: center; max-width: 640px">A necessary health and comfort expense becomes an environmental and economic benefit.</p>
+</div>
+</section>
+
 <section id="how" style="background: #0F2E4E; border-top: 1px solid #1F4A73; border-bottom: 1px solid #1F4A73">
 <div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
 <h2 style="margin: 0 0 12px; font-size: 36px; line-height: 1.15; font-weight: 700; color: #FFFFFF">We turn ACs into water producers and air purifiers</h2>
