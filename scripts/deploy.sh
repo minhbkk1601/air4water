@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Publish the AIR4WATER site at https://air4water.quadras.digital (Google Cloud Run, same project as GoKadie).
 # Run in Google Cloud Shell, from the folder that holds index.html:
-#   unzip -o air4water-site.zip -d air4water-site && cd air4water-site && bash scripts/deploy.sh
+#   git clone https://github.com/minhbkk1601/air4water && cd air4water && bash scripts/deploy.sh
+# To update later: cd ~/air4water && git pull && bash scripts/deploy.sh
 # Safe to re-run: it redeploys the site and skips the domain steps once they are done.
 
 PROJECT_ID="${PROJECT_ID:-gokadie-261212-20677}"
