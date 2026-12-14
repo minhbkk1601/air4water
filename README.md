@@ -1,6 +1,6 @@
 # AIR4WATER website
 
-Static site, no build step. `index.html` + `assets/`.
+Static site, no build step. `index.html`, `how-it-works.html`, `team.html`, `contact.html` + `assets/` (header and footer are repeated in each page).
 
 Staging: air4water.quadras.digital (hidden from search engines via `robots.txt` and a `noindex` meta tag; remove both at launch).
 

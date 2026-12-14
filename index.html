@@ -16,31 +16,31 @@
 body{margin:0;background:#0A2540}
 a{color:#7FD3E0}a:hover{color:#FFFFFF}
 input,textarea,button{font:inherit}
-@media (max-width:760px){.nav-links{display:none !important}.h1{font-size:40px !important}.sec{padding-top:64px !important;padding-bottom:64px !important}}
+@media (max-width:760px){nav[aria-label=Main]{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:space-between;gap:8px !important;font-size:14px !important}.h1{font-size:40px !important}.sec{padding-top:64px !important;padding-bottom:64px !important}}
 </style>
 </head>
 <body>
-<div style="font-family: 'Golos Text', Arial, sans-serif; color: #C3D3E2; background: #0A2540; min-height: 100vh; line-height: 1.55">
-
+<div style="font-family: 'Golos Text', Arial, sans-serif; color: #C3D3E2; background: #0A2540; min-height: 100vh; display: flex; flex-direction: column; line-height: 1.55">
 <header style="border-bottom: 1px solid #1F4A73">
 <nav aria-label="Main" style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<a href="#top" style="display: flex; align-items: center"><img src="assets/logo.png" alt="AIR4WATER" style="height: 48px; width: auto; display: block"></a>
+<a href="index.html" style="display: flex; align-items: center"><img src="assets/logo.png" alt="AIR4WATER home" style="height: 48px; width: auto; display: block"></a>
 <div class="nav-links" style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
-<a href="#how" style="color: #C3D3E2; text-decoration: none">How it works</a>
-<a href="#team" style="color: #C3D3E2; text-decoration: none">Team</a>
-<a href="#contact" style="color: #C3D3E2; text-decoration: none">Contact</a>
+<a href="index.html" aria-current="page" style="color: #FFFFFF; text-decoration: none; border-bottom: 2px solid #13A8BE; padding-bottom: 4px">Home</a>
+<a href="how-it-works.html" style="color: #C3D3E2; text-decoration: none">How it works</a>
+<a href="team.html" style="color: #C3D3E2; text-decoration: none">Team</a>
+<a href="contact.html" style="color: #C3D3E2; text-decoration: none">Contact</a>
 </div>
-<a href="#contact" style="background: #13A8BE; color: #06182B; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 700; font-size: 15px; white-space: nowrap">Get in touch</a>
+<a href="contact.html" style="background: #13A8BE; color: #06182B; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 700; font-size: 15px; white-space: nowrap">Get in touch</a>
 </nav>
 </header>
-
+<main style="flex: 1 0 auto">
 <section id="top" class="sec" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <h1 class="h1" style="margin: 0; font-weight: 800; font-size: 56px; line-height: 1.06; letter-spacing: -0.02em; color: #FFFFFF">Every air conditioner can make <span style="color: #7FD3E0">drinking water.</span></h1>
 <p style="margin: 0; font-size: 19px; max-width: 500px">AIR4WATER is an add-on for the split AC you already own. It turns the humidity your AC removes into clean drinking water, and brings fresh, filtered air into the room.</p>
 <div style="display: flex; gap: 12px; flex-wrap: wrap">
-<a href="#contact" style="background: #13A8BE; color: #06182B; text-decoration: none; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 16px">Get in touch</a>
-<a href="#how" style="color: #FFFFFF; text-decoration: none; padding: 14px 25px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #3A6B8F">How it works</a>
+<a href="contact.html" style="background: #13A8BE; color: #06182B; text-decoration: none; padding: 15px 26px; border-radius: 8px; font-weight: 700; font-size: 16px">Get in touch</a>
+<a href="how-it-works.html" style="color: #FFFFFF; text-decoration: none; padding: 14px 25px; border-radius: 8px; font-weight: 600; font-size: 16px; border: 1px solid #3A6B8F">How it works</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px 40px; margin-top: 12px; padding-top: 24px; border-top: 1px solid #1F4A73">
 <div><div style="font-size: 44px; font-weight: 800; line-height: 1.1; color: #FFFFFF; font-variant-numeric: tabular-nums"><span data-count="1200000000" data-final="1.2 billion">0</span></div><div style="font-size: 14px; margin-top: 4px">split ACs already installed worldwide</div></div>
@@ -54,72 +54,13 @@ input,textarea,button{font:inherit}
 <img src="assets/hero-family.webp" alt="A family at home with an AC and an AIR4WATER water dispenser" style="width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 20px; display: block">
 </div>
 </section>
-
-<section id="how" style="background: #0F2E4E; border-top: 1px solid #1F4A73; border-bottom: 1px solid #1F4A73">
-<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
-<h2 style="margin: 0 0 12px; font-size: 36px; line-height: 1.15; font-weight: 700; color: #FFFFFF">We turn ACs into water producers and air purifiers</h2>
-<p style="margin: 0 0 40px; font-size: 17px; max-width: 620px">It fits on your existing AC and never interrupts its cooling.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
-<div style="background: #12355A; border: 1px solid #1F4A73; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4v28M6 11l24 14M30 11L6 25" stroke="#13A8BE" stroke-width="2.4" stroke-linecap="round"/></svg>
-<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Cool</h3>
-<p style="margin: 0; font-size: 15px">Your AC keeps working exactly as it does today.</p>
-</div>
-<div style="background: #12355A; border: 1px solid #1F4A73; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M4 12h18a4 4 0 1 0-4-4M4 19h24a4 4 0 1 1-4 4M4 26h12" fill="none" stroke="#13A8BE" stroke-width="2.4" stroke-linecap="round"/></svg>
-<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Fresh air</h3>
-<p style="margin: 0; font-size: 15px">Purified outdoor air, instead of the same stale air going round.</p>
-</div>
-<div style="background: #12355A; border: 1px solid #1F4A73; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
-<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4c5 7 9 11.5 9 16a9 9 0 0 1-18 0c0-4.5 4-9 9-16z" fill="none" stroke="#13A8BE" stroke-width="2.4"/></svg>
-<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">Drinking water</h3>
-<p style="margin: 0; font-size: 15px">Filtered, mineralised and UV-C disinfected. Free of plastic bottles.</p>
-</div>
-</div>
-</div>
-</section>
-
 <section aria-label="Recognition" class="sec" style="max-width: 1120px; margin: 0 auto; padding: 72px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; text-align: center">
 <div><div style="font-size: 22px; font-weight: 700; color: #FFFFFF">SGS-verified</div><p style="margin: 4px 0 0; font-size: 15px">drinking-water quality</p></div>
 <div><div style="font-size: 22px; font-weight: 700; color: #FFFFFF">Global Water Award 2025</div><p style="margin: 4px 0 0; font-size: 15px">2nd Runner-Up, Mohammed bin Rashid Al Maktoum Global Water Award</p></div>
 <div><div style="font-size: 22px; font-weight: 700; color: #FFFFFF">Patented</div><p style="margin: 4px 0 0; font-size: 15px">5 patent filings worldwide</p></div>
 </section>
 
-<section id="team" style="background: #0F2E4E; border-top: 1px solid #1F4A73">
-<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px">
-<h2 style="margin: 0 0 40px; font-size: 36px; line-height: 1.15; font-weight: 700; color: #FFFFFF">Our team</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 32px 20px; text-align: center">
-<div><img src="assets/team-janick.webp" alt="Janick Simeray" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Janick Simeray</div><div style="font-size: 14px; color: #7FD3E0">Founder and CTO</div></div>
-<div><img src="assets/team-frederic.webp" alt="Frédéric Holive" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Frédéric Holive</div><div style="font-size: 14px; color: #7FD3E0">CEO</div></div>
-<div><img src="assets/team-minh.webp" alt="Minh Yvonet" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Minh Yvonet</div><div style="font-size: 14px; color: #7FD3E0">COO</div></div>
-<div><img src="assets/team-vincent.webp" alt="Vincent de Givry" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Vincent de Givry</div><div style="font-size: 14px; color: #7FD3E0">CFO</div></div>
-<div><img src="assets/team-faris.webp" alt="Dr Faris Ahmed" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Dr Faris Ahmed</div><div style="font-size: 14px; color: #7FD3E0">CSO</div></div>
-<div><img src="assets/team-edward.webp" alt="Prof. Edward Nardell" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; background: #EAF6F8; display: block; margin: 0 auto 14px"><div style="font-weight: 700; color: #FFFFFF">Prof. Edward Nardell</div><div style="font-size: 14px; color: #7FD3E0">Scientific Advisor</div></div>
-</div>
-</div>
-</section>
-
-<section id="contact" style="background: #12355A">
-<div class="sec" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-size: 36px; line-height: 1.15; color: #FFFFFF; font-weight: 700">Get in touch</h2>
-<p style="margin: 0; font-size: 17px">For partnerships, distribution and press.</p>
-<div style="display: flex; flex-direction: column; gap: 6px; font-size: 16px">
-<a href="mailto:janick@air4water.com" style="color: #7FD3E0">janick@air4water.com</a>
-<span style="color: #FFFFFF">+852 9232 9489</span>
-<span>Kowloon, Hong Kong</span>
-</div>
-<a href="https://wa.me/85292329489" style="align-self: flex-start; margin-top: 8px; background: #FFFFFF; color: #0A2540; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: 700; font-size: 15px">WhatsApp us</a>
-</div>
-<form id="contact-form" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #FFFFFF">Name<input type="text" name="name" required style="padding: 12px; border: 1px solid #3A6B8F; border-radius: 8px; font-size: 15px; background: #0A2540; color: #FFFFFF"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #FFFFFF">Email<input type="email" name="email" required style="padding: 12px; border: 1px solid #3A6B8F; border-radius: 8px; font-size: 15px; background: #0A2540; color: #FFFFFF"></label>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #FFFFFF">Message<textarea name="message" rows="4" required style="padding: 12px; border: 1px solid #3A6B8F; border-radius: 8px; font-size: 15px; background: #0A2540; color: #FFFFFF; resize: vertical"></textarea></label>
-<button type="submit" style="align-self: flex-start; background: #13A8BE; color: #06182B; border: 0; padding: 14px 28px; border-radius: 8px; font-weight: 700; font-size: 16px; cursor: pointer">Send</button>
-</form>
-</div>
-</section>
-
+</main>
 <footer style="background: #07182B; font-size: 13px; color: #8FA3B8">
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px; text-align: center">© 2026 Fountair Ltd. AIR4WATER® is a registered trademark of Fountair Ltd.</div>
 </footer>
@@ -131,8 +72,6 @@ function fmt(n){return n>=1e9?(n/1e9).toFixed(1)+' billion':n>=1e6?Math.round(n/
 function show(el,p){var v=fmt(+el.dataset.count*p);el.textContent=(el.dataset.prefix||'')+v+(el.dataset.suffix||'');}
 function run(){var start=performance.now(),dur=2200;function tick(now){var t=Math.min(1,(now-start)/dur),p=1-Math.pow(1-t,3);els.forEach(function(el){if(t>=1){el.textContent=el.dataset.final;}else{show(el,p);}});if(t<1)requestAnimationFrame(tick);}requestAnimationFrame(tick);}
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(el){el.textContent=el.dataset.final;});}else{run();}
-var f=document.getElementById('contact-form');
-f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f);var body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\n\n'+d.get('message');window.location.href='mailto:janick@air4water.com?subject='+encodeURIComponent('Website enquiry from '+d.get('name'))+'&body='+encodeURIComponent(body);});
 })();
 </script>
 </body>
