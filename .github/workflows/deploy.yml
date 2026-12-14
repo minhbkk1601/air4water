@@ -1,0 +1,39 @@
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: vars.GCP_WIF_PROVIDER != ''
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+
+      - uses: google-github-actions/setup-gcloud@v2
+
+      - name: Deploy to Cloud Run
+        run: |
+          gcloud run deploy air4water-site --source . --region asia-southeast1 \
+            --project "${{ vars.GCP_PROJECT_ID }}" --quiet
+
+      - name: Health check
+        run: |
+          URL="$(gcloud run services describe air4water-site --region asia-southeast1 --project "${{ vars.GCP_PROJECT_ID }}" --format='value(status.url)')"
+          curl -fsS --retry 5 --retry-delay 5 "$URL/health"
